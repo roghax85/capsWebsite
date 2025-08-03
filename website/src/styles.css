@@ -1,1 +1,137 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global font and background */
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #f4f8fb;
+	color: #222;
+	margin: 0;
+	padding: 0;
+}
+
+/* Header styles */
+.main-header {
+	position: sticky;
+	top: 0;
+	width: 100%;
+	background: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 2rem;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+	z-index: 100;
+	max-width: 70%;
+	height: 6.25rem;
+	margin: 0 auto;
+}
+.header-left {
+	display: flex;
+	align-items: center;
+	gap: 1.2rem;
+}
+.header-title {
+	font-size: 2rem;
+	color: #005baa;
+	font-weight: 700;
+	margin: 0;
+	letter-spacing: 1px;
+}
+.header-logo {
+	height: 62px;
+	width: auto;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.header-right {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+.header-menu {
+	display: flex;
+	gap: 1.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.header-menu li a {
+	color: #005baa;
+	text-decoration: none;
+	font-weight: 500;
+	font-size: 1rem;
+	transition: color 0.2s;
+	padding: 0.25rem 0.5rem;
+	border-radius: 4px;
+}
+.header-menu li a:hover {
+	color: #fff;
+	background: #005baa;
+}
+.header-desc {
+	margin: 0 0 0.05rem 0;
+	font-size: 0.95rem;
+	color: #444;
+	padding-bottom: 0;
+}
+.header-menu {
+	margin-top: 0;
+}
+
+/* Banner image */
+.home-banner-img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+	margin: 0 auto 2rem auto;
+}
+
+/* Main content container */
+.main-content {
+	max-width: 900px;
+	margin: 2rem auto;
+	padding: 2rem;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+h1, h2, h3 {
+	color: #005baa;
+	font-weight: 700;
+	margin-top: 0;
+}
+
+a {
+	color: #005baa;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+a:hover {
+	color: #003366;
+}
+
+button, .btn {
+	background: #005baa;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 0.5rem 1.2rem;
+	font-size: 1rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+button:hover, .btn:hover {
+	background: #003366;
+}
+
+footer {
+	margin-top: 2rem;
+	padding: 1.5rem 0 0 0;
+	border-top: 1px solid #e0e0e0;
+	text-align: center;
+	color: #666;
+	font-size: 0.95rem;
+	background: #f4f8fb;
+}
